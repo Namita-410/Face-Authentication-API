@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+deepface
+tf-keras
+nest-asyncio
+pillow
+numpy
+opencv-python
+requests
+python-multipart
